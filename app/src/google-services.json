@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "631721558602",
+    "firebase_url": "https://paddycare-app-default-rtdb.firebaseio.com",
+    "project_id": "paddycare-app",
+    "storage_bucket": "paddycare-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631721558602:android:7ead83a21a03898bc7dcb3",
+        "android_client_info": {
+          "package_name": "com.example.paddycareapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "631721558602-31717rtqd1uj0vdg4dvkitb2h7pohvoa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpw0F6TBWXVh6mHV2DFIttc_Rj_FwCPYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "631721558602-31717rtqd1uj0vdg4dvkitb2h7pohvoa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631721558602:android:f6baa87e92018b2ac7dcb3",
+        "android_client_info": {
+          "package_name": "com.example.paddycareapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "631721558602-eo4msro54ejr2mmh9kbi4k8kr48bao3f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.paddycareapplication",
+            "certificate_hash": "42e47db013decb6ea2822f39678d93c4e672a6f1"
+          }
+        },
+        {
+          "client_id": "631721558602-31717rtqd1uj0vdg4dvkitb2h7pohvoa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpw0F6TBWXVh6mHV2DFIttc_Rj_FwCPYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "631721558602-31717rtqd1uj0vdg4dvkitb2h7pohvoa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
