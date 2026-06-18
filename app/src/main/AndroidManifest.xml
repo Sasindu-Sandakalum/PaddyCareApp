@@ -23,10 +23,6 @@
         <activity android:name=".MainActivity" />
         <activity android:name=".LogMachOwnActivity" />
         <activity android:name=".MachineDashboardActivity" />
-        <activity
-            android:name=".MainActivity2"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
