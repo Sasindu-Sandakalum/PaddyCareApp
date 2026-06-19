@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">PaddyCareApp</string>
+    <string name="farmer_dashboard">Farmer Dashboard</string>
+    <string name="hello_name">Hello Name,</string>
+    <string name="notifications">Notifications</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_weather">Weather</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_machines">Machines</string>
+    <string name="nav_calculate">Calculate</string>
 </resources>

@@ -2,8 +2,13 @@
     <!-- Base application theme. -->
     <style name="Base.Theme.PaddyCareApp" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:fontFamily">@font/sf_pro_display</item>
     </style>
 
     <style name="Theme.PaddyCareApp" parent="Base.Theme.PaddyCareApp" />
+
+    <style name="RoundedCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
 </resources>

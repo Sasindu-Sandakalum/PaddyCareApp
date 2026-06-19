@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <!-- Machine Image -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_machine_image"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/RoundedCorners"
+            android:src="@drawable/heading_logo" />
+
+        <!-- Machine Name -->
+        <TextView
+            android:id="@+id/tv_machine_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Tsunami"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/iv_favorite"
+            app:layout_constraintStart_toEndOf="@id/iv_machine_image"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Favorite Icon -->
+        <ImageView
+            android:id="@+id/iv_favorite"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_heart"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Machine Type Badge -->
+        <TextView
+            android:id="@+id/tv_machine_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/badge_bg"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:text="Harvester"
+            android:textColor="#2E7D32"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/tv_machine_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_machine_name" />
+
+        <!-- Location -->
+        <ImageView
+            android:id="@+id/iv_location_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/ic_location"
+            app:layout_constraintStart_toStartOf="@id/tv_machine_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_machine_type" />
+
+        <TextView
+            android:id="@+id/tv_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="Galle"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_location_icon"
+            app:layout_constraintStart_toEndOf="@id/iv_location_icon"
+            app:layout_constraintTop_toTopOf="@id/iv_location_icon" />
+
+        <!-- Separator Dot -->
+        <TextView
+            android:id="@+id/tv_dot_separator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="•"
+            android:textColor="#757575"
+            app:layout_constraintBottom_toBottomOf="@id/tv_location"
+            app:layout_constraintStart_toEndOf="@id/tv_location"
+            app:layout_constraintTop_toTopOf="@id/tv_location" />
+
+        <!-- Working Hours -->
+        <ImageView
+            android:id="@+id/iv_time_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="4dp"
+            android:src="@drawable/ic_time"
+            app:layout_constraintBottom_toBottomOf="@id/tv_dot_separator"
+            app:layout_constraintStart_toEndOf="@id/tv_dot_separator"
+            app:layout_constraintTop_toTopOf="@id/tv_dot_separator" />
+
+        <TextView
+            android:id="@+id/tv_working_hours"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="15 Working Hours"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_time_icon"
+            app:layout_constraintStart_toEndOf="@id/iv_time_icon"
+            app:layout_constraintTop_toTopOf="@id/iv_time_icon" />
+
+        <!-- Fuel Type -->
+        <ImageView
+            android:id="@+id/iv_fuel_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginTop="8dp"
+            android:src="@drawable/ic_fuel"
+            app:layout_constraintStart_toStartOf="@id/tv_machine_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_location" />
+
+        <TextView
+            android:id="@+id/tv_fuel_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="Diesel"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_fuel_icon"
+            app:layout_constraintStart_toEndOf="@id/iv_fuel_icon"
+            app:layout_constraintTop_toTopOf="@id/iv_fuel_icon" />
+
+        <!-- Manufactured Year -->
+        <ImageView
+            android:id="@+id/iv_calendar_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/ic_calendar"
+            app:layout_constraintBottom_toBottomOf="@id/tv_fuel_type"
+            app:layout_constraintStart_toEndOf="@id/tv_fuel_type"
+            app:layout_constraintTop_toTopOf="@id/tv_fuel_type" />
+
+        <TextView
+            android:id="@+id/tv_year"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="2020"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_calendar_icon"
+            app:layout_constraintStart_toEndOf="@id/iv_calendar_icon"
+            app:layout_constraintTop_toTopOf="@id/iv_calendar_icon" />
+
+        <!-- Condition -->
+        <ImageView
+            android:id="@+id/iv_star_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/ic_star"
+            app:layout_constraintBottom_toBottomOf="@id/tv_year"
+            app:layout_constraintStart_toEndOf="@id/tv_year"
+            app:layout_constraintTop_toTopOf="@id/tv_year" />
+
+        <TextView
+            android:id="@+id/tv_condition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="Good"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_star_icon"
+            app:layout_constraintStart_toEndOf="@id/iv_star_icon"
+            app:layout_constraintTop_toTopOf="@id/iv_star_icon" />
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/tv_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Rs. 500 /hr"
+            android:textColor="#2E7D32"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_working_hours" />
+
+        <!-- Book Now Button -->
+        <TextView
+            android:id="@+id/btn_book_now"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/button_bg"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="8dp"
+            android:text="Book Now"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_price" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>
